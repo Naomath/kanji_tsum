@@ -1,0 +1,20 @@
+{
+  "name": "kanji-battle",
+  "version": "1.0.0",
+  "description": "漢字積みゲーム",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "matter-js": "^0.19.0",
+    "poly-decomp": "^0.3.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
